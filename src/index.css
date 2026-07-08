@@ -45,3 +45,12 @@ ol {
 p[role="alert"] {
   color: red;
 }
+
+.activity {
+  display: flex;
+  gap: 1rem;
+}
+
+.activity p {
+  margin-right: -1000px;
+}
